@@ -28,8 +28,7 @@ public:
             q.push(lists[i]);
         }
 
-        if(lists.size()==0)
-        return NULL;
+        
 
         ListNode* head=NULL;
         ListNode* tail=NULL;
