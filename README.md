@@ -16,12 +16,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0023-merge-k-sorted-lists) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Simulation
@@ -52,4 +54,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
+## Binary Search
+|  |
+| ------- |
+| [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
+## Sorting
+|  |
+| ------- |
+| [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
 <!---LeetCode Topics End-->
