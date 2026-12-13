@@ -16,11 +16,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0023-merge-k-sorted-lists) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Simulation
 |  |
@@ -46,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/sujal375negi-dev/LC200/tree/master/1844-replace-all-digits-with-characters) |
+## Greedy
+|  |
+| ------- |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 <!---LeetCode Topics End-->
