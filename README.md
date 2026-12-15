@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0023-merge-k-sorted-lists) |
 | [0295-find-median-from-data-stream](https://github.com/sujal375negi-dev/LC200/tree/master/0295-find-median-from-data-stream) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
@@ -54,11 +55,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sujal375negi-dev/LC200/tree/master/1844-replace-all-digits-with-characters) |
 ## Greedy
 |  |
 | ------- |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 ## Two Pointers
 |  |
@@ -74,11 +77,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/sujal375negi-dev/LC200/tree/master/0295-find-median-from-data-stream) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
 ## Hash Table
 |  |
 | ------- |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -99,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/sujal375negi-dev/LC200/tree/master/1992-find-all-groups-of-farmland) |
+## Counting
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 <!---LeetCode Topics End-->
