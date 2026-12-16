@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
+| [1338-reduce-array-size-to-the-half](https://github.com/sujal375negi-dev/LC200/tree/master/1338-reduce-array-size-to-the-half) |
 | [1992-find-all-groups-of-farmland](https://github.com/sujal375negi-dev/LC200/tree/master/1992-find-all-groups-of-farmland) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
+| [1338-reduce-array-size-to-the-half](https://github.com/sujal375negi-dev/LC200/tree/master/1338-reduce-array-size-to-the-half) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Simulation
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
+| [1338-reduce-array-size-to-the-half](https://github.com/sujal375negi-dev/LC200/tree/master/1338-reduce-array-size-to-the-half) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 ## Two Pointers
 |  |
@@ -79,11 +82,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
+| [1338-reduce-array-size-to-the-half](https://github.com/sujal375negi-dev/LC200/tree/master/1338-reduce-array-size-to-the-half) |
 ## Hash Table
 |  |
 | ------- |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
+| [1338-reduce-array-size-to-the-half](https://github.com/sujal375negi-dev/LC200/tree/master/1338-reduce-array-size-to-the-half) |
 ## Sliding Window
 |  |
 | ------- |
