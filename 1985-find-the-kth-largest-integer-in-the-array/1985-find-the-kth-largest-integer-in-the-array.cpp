@@ -3,7 +3,7 @@ public:
     class compare
     {
         public:
-        bool operator()(string a,string b)
+        bool operator()(const string& a,const string& b)
         {
             if(a.size()!=b.size())
             return a.size()>b.size();
