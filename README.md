@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/sujal375negi-dev/LC200/tree/master/0036-valid-sudoku) |
+| [0073-set-matrix-zeroes](https://github.com/sujal375negi-dev/LC200/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sujal375negi-dev/LC200/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/sujal375negi-dev/LC200/tree/master/0036-valid-sudoku) |
+| [0073-set-matrix-zeroes](https://github.com/sujal375negi-dev/LC200/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/sujal375negi-dev/LC200/tree/master/0036-valid-sudoku) |
+| [0073-set-matrix-zeroes](https://github.com/sujal375negi-dev/LC200/tree/master/0073-set-matrix-zeroes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sujal375negi-dev/LC200/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/sujal375negi-dev/LC200/tree/master/1992-find-all-groups-of-farmland) |
 ## Counting
