@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2974-minimum-number-game](https://github.com/sujal375negi-dev/LC200/tree/master/2974-minimum-number-game) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
+| [3842-toggle-light-bulbs](https://github.com/sujal375negi-dev/LC200/tree/master/3842-toggle-light-bulbs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/sujal375negi-dev/LC200/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Heap (Priority Queue)
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2974-minimum-number-game](https://github.com/sujal375negi-dev/LC200/tree/master/2974-minimum-number-game) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
+| [3842-toggle-light-bulbs](https://github.com/sujal375negi-dev/LC200/tree/master/3842-toggle-light-bulbs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/sujal375negi-dev/LC200/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Linked List
 |  |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2974-minimum-number-game](https://github.com/sujal375negi-dev/LC200/tree/master/2974-minimum-number-game) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sujal375negi-dev/LC200/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sujal375negi-dev/LC200/tree/master/3842-toggle-light-bulbs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/sujal375negi-dev/LC200/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Hash Table
 |  |
@@ -125,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](https://github.com/sujal375negi-dev/LC200/tree/master/1338-reduce-array-size-to-the-half) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sujal375negi-dev/LC200/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sujal375negi-dev/LC200/tree/master/3842-toggle-light-bulbs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/sujal375negi-dev/LC200/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Sliding Window
 |  |
