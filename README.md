@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/sujal375negi-dev/LC200/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sujal375negi-dev/LC200/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/sujal375negi-dev/LC200/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0973-k-closest-points-to-origin](https://github.com/sujal375negi-dev/LC200/tree/master/0973-k-closest-points-to-origin) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
 | [0295-find-median-from-data-stream](https://github.com/sujal375negi-dev/LC200/tree/master/0295-find-median-from-data-stream) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sujal375negi-dev/LC200/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/sujal375negi-dev/LC200/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/sujal375negi-dev/LC200/tree/master/0786-k-th-smallest-prime-fraction) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/sujal375negi-dev/LC200/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/sujal375negi-dev/LC200/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/sujal375negi-dev/LC200/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [1338-reduce-array-size-to-the-half](https://github.com/sujal375negi-dev/LC200/tree/master/1338-reduce-array-size-to-the-half) |
