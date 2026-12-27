@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/sujal375negi-dev/LC200/tree/master/2974-minimum-number-game) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/sujal375negi-dev/LC200/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3842-toggle-light-bulbs](https://github.com/sujal375negi-dev/LC200/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sujal375negi-dev/LC200/tree/master/3894-traffic-signal-color) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/sujal375negi-dev/LC200/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Linked List
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/sujal375negi-dev/LC200/tree/master/1844-replace-all-digits-with-characters) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/sujal375negi-dev/LC200/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sujal375negi-dev/LC200/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/sujal375negi-dev/LC200/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/sujal375negi-dev/LC200/tree/master/0973-k-closest-points-to-origin) |
+| [3894-traffic-signal-color](https://github.com/sujal375negi-dev/LC200/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
