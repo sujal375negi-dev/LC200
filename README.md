@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/sujal375negi-dev/LC200/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/sujal375negi-dev/LC200/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/sujal375negi-dev/LC200/tree/master/0229-majority-element-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sujal375negi-dev/LC200/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sujal375negi-dev/LC200/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/sujal375negi-dev/LC200/tree/master/0229-majority-element-ii) |
 | [0295-find-median-from-data-stream](https://github.com/sujal375negi-dev/LC200/tree/master/0295-find-median-from-data-stream) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sujal375negi-dev/LC200/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sujal375negi-dev/LC200/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/sujal375negi-dev/LC200/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/sujal375negi-dev/LC200/tree/master/0208-implement-trie-prefix-tree) |
+| [0229-majority-element-ii](https://github.com/sujal375negi-dev/LC200/tree/master/0229-majority-element-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sujal375negi-dev/LC200/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
@@ -168,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/sujal375negi-dev/LC200/tree/master/0229-majority-element-ii) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sujal375negi-dev/LC200/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/sujal375negi-dev/LC200/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -188,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sujal375negi-dev/LC200/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/sujal375negi-dev/LC200/tree/master/0229-majority-element-ii) |
 ## Ordered Set
 |  |
 | ------- |
