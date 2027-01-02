@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/sujal375negi-dev/LC200/tree/master/0208-implement-trie-prefix-tree) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sujal375negi-dev/LC200/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sujal375negi-dev/LC200/tree/master/1844-replace-all-digits-with-characters) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/sujal375negi-dev/LC200/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sujal375negi-dev/LC200/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sujal375negi-dev/LC200/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/sujal375negi-dev/LC200/tree/master/0767-reorganize-string) |
 | [1338-reduce-array-size-to-the-half](https://github.com/sujal375negi-dev/LC200/tree/master/1338-reduce-array-size-to-the-half) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sujal375negi-dev/LC200/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sujal375negi-dev/LC200/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/sujal375negi-dev/LC200/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sujal375negi-dev/LC200/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
